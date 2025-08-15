@@ -1,0 +1,31 @@
+
+#include <stdio.h>
+
+int main() {
+    int start, end, i, sum = 0;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &start, &end);
+
+    // Make sure start is less than or equal to end
+    if (start > end) {
+        int temp = start;
+        start = end;
+        end = temp;
+    }
+
+    printf("Sum of numbers between %d and %d:\n", start, end);
+
+    // Print the sequence and calculate sum
+    for (i = start; i <= end; i++) {
+        printf("%d", i);
+        sum += i;
+        if (i < end) {
+            printf(" + ");
+        }
+    }
+
+    printf(" = %d\n", sum);
+
+    return 0;
+}
